@@ -101,48 +101,6 @@ HelpNet/
 
 ---
 
-# 🚀 Installation Guide
-
-## Clone Repository
-
-```bash id="l1v9qp"
-git clone https://github.com/db036703-eng/HelpNet.git
-cd HelpNet
-```
-
-## Create Virtual Environment
-
-```bash id="q3x7tm"
-python -m venv venv
-```
-
-## Activate Environment
-
-### Windows
-
-```bash id="n8k2wr"
-venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash id="u4m5zx"
-source venv/bin/activate
-```
-
-## Install Dependencies
-
-```bash id="j9p1vk"
-pip install -r requirements.txt
-```
-
-## Run Application
-
-```bash id="c2x8mn"
-python app.py
-```
-
----
 
 #  Live Demo
 
